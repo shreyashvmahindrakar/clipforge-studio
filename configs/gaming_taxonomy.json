@@ -1,0 +1,12 @@
+{
+  "semantic_groups": {
+    "gaming_action": ["police_chase", "combat", "explosion", "vehicle_collision", "high_speed_driving", "unexpected_escape", "mission_completion"],
+    "creator_reaction": ["creator_laughter", "surprise", "excitement", "frustration", "verbal_reaction"],
+    "gaming_humour": ["npc_interaction", "unexpected_physics", "funny_mistake", "accidental_failure", "strange_character_behaviour"],
+    "gaming_story": ["interesting_conversation", "quest_development", "unexpected_reveal", "memorable_scene"],
+    "gaming_achievement": ["successful_challenge", "rare_event", "victory", "new_discovery"]
+  },
+  "visual_signals": ["high_motion", "scene_change"],
+  "non_highlight_labels": ["menu_navigation", "loading_screen", "idle_gameplay"],
+  "reaction_phrases": ["no way", "what just happened", "did you see", "oh my god", "that was incredible", "let's go"]
+}

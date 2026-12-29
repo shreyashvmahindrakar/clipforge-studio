@@ -1,0 +1,8 @@
+[mcp_servers.clipforge]
+command = 'C:\project income\clipforge-studio\.venv\Scripts\python.exe'
+args = ["-m", "mcp_server.server"]
+cwd = 'C:\project income\clipforge-studio'
+env = { CLIPFORGE_API_URL = "http://127.0.0.1:8765" }
+startup_timeout_sec = 20
+tool_timeout_sec = 30
+default_tools_approval_mode = "writes"

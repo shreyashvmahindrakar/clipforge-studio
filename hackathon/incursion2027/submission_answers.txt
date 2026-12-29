@@ -1,0 +1,34 @@
+Incursion 2027 Round 1 form — copy-ready answers
+Team: Stark Industries
+College: HNCC
+Track: TRACK 01 — Rogue Protocol (AI & Agentic Systems)
+Problem statement selection: RP-3 — Build Once, Share Forever: Installable Agentic Workflows for Students and Developers
+All other track problem statement dropdowns: Not Applicable (N/A)
+
+Project Title
+ClipForge Studio: An Installable Agentic Workflow for Creator Teams
+
+Problem Statement
+Recording a long stream is only the start. A student creator team must store source files, hunt through hours of footage for a complete moment, make a portrait edit, write a truthful title and description, and decide when and how to publish. A 10-hour recording takes five hours to review even at 2× speed, before editing. YouTube reported over 20 million daily uploads in 2025; a 2026 survey of 1,000 creators across platforms found nearly 20 hours per week spent planning, filming and editing. Fixed macros fail when files move and can overwrite work without review. We need a shareable workflow that adapts to the source and makes risky actions visible. These figures describe workload and competition; they do not measure channel dropout.
+
+Proposed Solution
+We propose a one-file Rings workflow pack around our existing local ClipForge Studio engine. An intake agent accepts an authorised YouTube link or local recording; a scout uses scene, speech, facecam and Gemini evidence; a clip agent ranks setup-to-payoff moments and renders portrait drafts; a packaging agent proposes grounded titles, descriptions and tags; a timing agent suggests an audience window for early viewership; and a publisher uses the YouTube API only under the creator's QC and permission policy. Codex can inspect and control ClipForge through MCP. The pack will show permissions on import, log actions in English and Hindi, and stop for approval before an unsafe write or external publication. The demo will use synthetic files and mock publishing. Complete 10-hour-plus processing and the installable Rings pack remain prototype goals.
+
+Key Features
+Six coordinated agent roles; authorised link/file intake; segmented long-source capture; evidence-based clip selection; facecam-aware portrait edits and QC; Gemini title/description drafts; audience-window suggestions; policy-gated automatic upload; Codex MCP control; one-file Rings import, permissions, approvals and Hindi log as RP-3 prototype work.
+
+Technology Stack
+Existing engine: Python, FastAPI, SQLite/SQLAlchemy, FFmpeg, OpenCV, speech transcription, Gemini Flash, React/TypeScript, Codex MCP tools and YouTube Data API publishing. Proposed RP-3 layer: one-file Rings workflow, six role modules, permissions manifest, approval gate, English/Hindi action log, synthetic fixtures and mock publisher.
+
+Proposed Architecture
+The proposed Rings coordinator imports as one file and displays its permissions. It assigns a task to six agent roles: intake, scout, clip, packaging, timing and publisher. Intake discovers a synthetic recording even after its Windows folder changes. The coordinator calls ClipForge's existing local FastAPI service and workers. ClipForge segments footage, analyzes scenes/speech/facecam with optional Gemini review, proposes story moments, renders through FFmpeg and checks technical quality. The packaging role drafts accurate metadata from clip evidence; the timing role uses creator-supplied audience windows, not a promise of algorithmic reach. Codex can inspect and revise via the existing MCP server. A review gate blocks deletes, overwrites, messages, spending and publishing without explicit approval. The hackathon demo uses a second Windows profile, moved folder, synthetic data, a mock upload and a Hindi action log. Existing engine components are built; the Rings pack and 10-hour-plus end-to-end proof are still planned.
+
+Upload
+submission\Stark_Industries_ClipForge_RP3_v2.pptx
+
+Source notes for the problem statement
+YouTube daily uploads: https://blog.youtube/news-and-events/happy-birthday-youtube-20/
+Manychat creator survey: https://manychat.com/report/
+YouTube publish timing guidance: https://support.google.com/youtube/answer/141805
+
+Before submitting, confirm the form still shows only Track 01 / RP-3, all other tracks are N/A, and the checkbox accurately reflects your team's chosen problem statement.

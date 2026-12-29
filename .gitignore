@@ -1,0 +1,19 @@
+.env
+scripts/vision_provider.local.ps1
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+*.db
+*.db-shm
+*.db-wal
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+storage/*
+!storage/.gitkeep
+
+# Local hackathon production files. Selected final submissions are tracked explicitly.
+hackathon/
+

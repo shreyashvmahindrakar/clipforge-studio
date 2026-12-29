@@ -1,0 +1,311 @@
+1
+00:00:00,340 --> 00:00:02,920
+Imagine this, your favorite YouTuber goes live,
+
+2
+00:00:03,120 --> 00:00:05,740
+and one reaction would make a brilliant
+
+3
+00:00:05,760 --> 00:00:08,040
+short. You have permission to use the
+
+4
+00:00:08,060 --> 00:00:09,660
+footage, you want to share it on
+
+5
+00:00:09,680 --> 00:00:11,760
+your own channel, and maybe build an
+
+6
+00:00:11,780 --> 00:00:13,840
+income from your work. But the stream
+
+7
+00:00:13,860 --> 00:00:16,660
+is 10 hours long. Even at
+
+8
+00:00:16,680 --> 00:00:18,520
+double speed, that's five hours just to
+
+9
+00:00:18,540 --> 00:00:21,080
+watch it. Then come the facecam crop,
+
+10
+00:00:21,440 --> 00:00:24,180
+captions, Title, Rendering, and Publish
+
+11
+00:00:24,200 --> 00:00:27,220
+Time. One short suddenly takes your whole weekend.
+
+12
+00:00:28,740 --> 00:00:31,540
+Here comes ClipForge Studio. Give it an
+
+13
+00:00:31,560 --> 00:00:33,840
+authorized link or a recording. It helps
+
+14
+00:00:33,860 --> 00:00:36,080
+find promising scenes, build a portrait edit
+
+15
+00:00:36,100 --> 00:00:38,420
+draft the title and description, and
+
+16
+00:00:38,440 --> 00:00:41,060
+prepare a controlled upload. You stay in
+
+17
+00:00:41,080 --> 00:00:42,940
+charge. Let me show you the real product.
+
+18
+00:00:44,420 --> 00:00:46,420
+First, you confirm the footage is yours
+
+19
+00:00:46,440 --> 00:00:48,820
+to use. Add a local file or
+
+20
+00:00:48,840 --> 00:00:51,560
+an authorized YouTube link. ClipForge captures
+
+21
+00:00:51,580 --> 00:00:54,360
+in segments and measures the scenes, sound,
+
+22
+00:00:54,640 --> 00:00:57,500
+speech, and visible face cam. Now that
+
+23
+00:00:57,520 --> 00:00:59,760
+huge recording becomes a timeline you can
+
+24
+00:00:59,780 --> 00:01:00,840
+search and inspect.
+
+25
+00:01:02,460 --> 00:01:04,520
+Next, the scout looks for more than
+
+26
+00:01:04,540 --> 00:01:06,320
+a loud sound or a quick camera
+
+27
+00:01:06,340 --> 00:01:08,960
+move. It ranks moments where scene changes
+
+28
+00:01:08,980 --> 00:01:11,840
+meet speech and audio, and shows why
+
+29
+00:01:11,860 --> 00:01:14,020
+each one was picked. You can check
+
+30
+00:01:14,040 --> 00:01:15,960
+the setup, the dialogue, and the payoff
+
+31
+00:01:15,980 --> 00:01:17,060
+before calling it a clip.
+
+32
+00:01:18,520 --> 00:01:20,700
+Here's the edit. ClipForge frames the
+
+33
+00:01:20,720 --> 00:01:23,160
+reaction above the gameplay, so both make
+
+34
+00:01:23,180 --> 00:01:25,120
+sense on a phone. It adds captions
+
+35
+00:01:25,140 --> 00:01:27,480
+and checks the render. This is a
+
+36
+00:01:27,500 --> 00:01:29,800
+real draft from the authorized sample. And
+
+37
+00:01:29,820 --> 00:01:31,780
+we still review the story, the face
+
+38
+00:01:31,800 --> 00:01:33,880
+cam, and every caption before publication.
+
+39
+00:01:35,450 --> 00:01:37,750
+The packaging role uses Gemini Flash to
+
+40
+00:01:37,770 --> 00:01:40,450
+suggest a title and description from selected
+
+41
+00:01:40,470 --> 00:01:42,990
+frames thend reliable transcript. It shows the
+
+42
+00:01:43,010 --> 00:01:45,650
+event and evidence behind the draft. You
+
+43
+00:01:45,670 --> 00:01:47,630
+choose the final words and correct anything
+
+44
+00:01:47,650 --> 00:01:50,350
+uncertain. A catchy hook matters, but
+
+45
+00:01:50,370 --> 00:01:52,710
+nobody can promise a video will go viral.
+
+46
+00:01:54,170 --> 00:01:56,470
+When should it go out? ClipForge uses
+
+47
+00:01:56,490 --> 00:01:58,410
+the audience windows you enter from YouTube
+
+48
+00:01:58,430 --> 00:02:01,170
+Studio to suggest a publish slot. That
+
+49
+00:02:01,190 --> 00:02:03,210
+may help reach early viewers. It cannot
+
+50
+00:02:03,230 --> 00:02:05,770
+predict long-term views. Quality checks
+
+51
+00:02:05,790 --> 00:02:08,550
+and your approval policy come first. Only
+
+52
+00:02:08,570 --> 00:02:10,330
+then can the YouTube API upload it.
+
+53
+00:02:11,660 --> 00:02:13,800
+Behind the scenes, six roles share the
+
+54
+00:02:13,820 --> 00:02:16,180
+work. Intake, Scout, Clip,
+
+55
+00:02:16,500 --> 00:02:18,220
+Packaging, Timing, and Publisher.
+
+56
+00:02:19,140 --> 00:02:21,480
+Python, FFmpeg, and Gemini do the
+
+57
+00:02:21,500 --> 00:02:24,300
+processing. Codex can inspect and revise the
+
+58
+00:02:24,320 --> 00:02:27,140
+workflow through MCP. Each role leaves
+
+59
+00:02:27,160 --> 00:02:28,660
+a result a person can review.
+
+60
+00:02:30,130 --> 00:02:32,250
+For the RP3 challenge, our next step
+
+61
+00:02:32,270 --> 00:02:34,710
+is a one-file Rings workflow. The
+
+62
+00:02:34,730 --> 00:02:36,570
+goal is to adapt when a source
+
+63
+00:02:36,590 --> 00:02:38,670
+folder moves on another Windows profile,
+
+64
+00:02:39,190 --> 00:02:42,130
+ask for permissions on import, pause before
+
+65
+00:02:42,150 --> 00:02:45,010
+unsafe writes or external publication, and
+
+66
+00:02:45,030 --> 00:02:47,150
+leave a clear English or Hindi action
+
+67
+00:02:47,170 --> 00:02:49,850
+log. That's our prototype goal. Not a
+
+68
+00:02:49,870 --> 00:02:51,290
+feature we're claiming is finished today.
+
+69
+00:02:52,720 --> 00:02:55,180
+Our Mood Monarch Creations channel has a video
+
+70
+00:02:55,200 --> 00:02:57,940
+at about 139,000 views.
+
+71
+00:02:58,400 --> 00:03:01,020
+That result came before ClipForge, and is
+
+72
+00:03:01,040 --> 00:03:03,740
+independent of this product. What ClipForge has
+
+73
+00:03:03,760 --> 00:03:06,340
+demonstrated is candidate ranking, a
+
+74
+00:03:06,360 --> 00:03:09,100
+portrait render, technical checks, and a
+
+75
+00:03:09,120 --> 00:03:11,900
+private YouTube test upload. Next, we make
+
+76
+00:03:11,920 --> 00:03:13,980
+that workflow easier to install and share
+
+77
+00:03:14,000 --> 00:03:16,700
+safely. ClipForge Studio by Stark
+
+78
+00:03:16,720 --> 00:03:18,120
+Industries at HNCC.
